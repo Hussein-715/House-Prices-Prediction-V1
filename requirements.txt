@@ -1,1 +1,3 @@
-requirements here...
+numpy 
+pandas 
+matplotlib
